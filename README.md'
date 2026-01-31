@@ -1,0 +1,21 @@
+# 🎬 Movie Success Predictor
+
+An end-to-end Machine Learning project that predicts whether a movie will be successful based on:
+
+- Popularity
+- Runtime
+- Number of Cast Members
+- Number of Genres
+
+## 🚀 Features
+- Data cleaning & feature engineering
+- Random Forest model
+- Scikit-learn Pipeline
+- Streamlit Web App
+
+## ▶️ Run the App
+
+streamlit run app.py
+
+## 📊 Model Performance
+Accuracy: ~79%
